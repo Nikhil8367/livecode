@@ -44,7 +44,6 @@ app.use((req, res, next) => {
 
 // -------------------- DB Connect --------------------
 const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/livecode';
-console.log('DEBUG MONGO_URI =', MONGO_URI);
 
 try {
   await mongoose.connect(MONGO_URI);
